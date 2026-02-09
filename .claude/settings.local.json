@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(mkdir:*)",
+      "Bash(date:*)",
+      "Bash(xargs:*)",
+      "Bash(find:*)",
+      "Skill(audit)",
+      "Skill(audit:*)",
+      "Skill(architect)",
+      "Skill(architect:*)",
+      "Skill(analyst)",
+      "Skill(analyst:*)",
+      "Skill(refinery)",
+      "Skill(refinery:*)",
+      "Skill(compounder)",
+      "Skill(compounder:*)",
+      "Skill(architect-system)",
+      "Skill(architect-system:*)",
+      "Bash(gh auth status:*)",
+      "Bash(gh api:*)",
+      "Bash(git init:*)",
+      "Bash(git -C /Users/cozy/Desktop/ai-projects/architect-system status)",
+      "Bash(git -C /Users/cozy/Desktop/ai-projects/architect-system diff --stat)",
+      "Bash(git -C /Users/cozy/Desktop/ai-projects/architect-system add:*)"
+    ]
+  }
+}

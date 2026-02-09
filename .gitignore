@@ -1,0 +1,23 @@
+# System outputs (generated per-user, not shared)
+system/audit-report.md
+system/blueprints/*.md
+system/reviews/*.md
+system/refinery-log.md
+system/compounder/*.md
+
+# Keep the directories but not their contents
+!system/blueprints/.gitkeep
+!system/reviews/.gitkeep
+!system/compounder/.gitkeep
+
+# Task tracking (personal)
+tasks/todo.md
+tasks/lessons.md
+
+# OS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~
