@@ -23,7 +23,14 @@
       "Bash(git init:*)",
       "Bash(git -C /Users/cozy/Desktop/ai-projects/architect-system status)",
       "Bash(git -C /Users/cozy/Desktop/ai-projects/architect-system diff --stat)",
-      "Bash(git -C /Users/cozy/Desktop/ai-projects/architect-system add:*)"
+      "Bash(git -C /Users/cozy/Desktop/ai-projects/architect-system add:*)",
+      "Bash(git -C /Users/cozy/Desktop/ai-projects/architect-system commit -m \"$\\(cat <<''EOF''\nInitial release: 5-skill productivity loop + orchestrator\n\nMulti-agent Claude Code skill system with interconnected skills:\n- /audit: maps workflow, scores tasks by time + energy drain\n- /architect: creates implementation blueprints before building\n- /analyst: 4-lens review with APPROVE/REVISE/REJECT verdicts\n- /refinery: convergence loop until quality thresholds met\n- /compounder: weekly review that feeds back into audit\n\nFile-based state in system/ enables persistent, resumable loops.\nEach cycle compounds insights from the previous one.\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(gh repo create:*)",
+      "WebFetch(domain:skills.sh)",
+      "WebFetch(domain:diataxis.fr)",
+      "WebFetch(domain:www.infoq.com)",
+      "Bash(wc:*)",
+      "Bash(git add:*)"
     ]
   }
 }
